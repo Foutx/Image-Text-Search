@@ -1,5 +1,13 @@
 # Image-Text Search 🔍
 
+![Скриншот 1: Галерея изображений](imgs/1.png)
+
+*Examples of photos in system*
+
+![Скриншот 2: Результаты поиска](imgs/2.png)
+
+*Search results for "landscape"*
+
 A search engine that finds images using text descriptions. Built with CLIP and FAISS.
 
 ---
